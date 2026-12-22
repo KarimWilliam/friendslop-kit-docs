@@ -1,6 +1,6 @@
 # Friendslop Kit
 
-A starting point for co-op party games in Unreal Engine 5.8: Steam hosting and joining,
+A starting point for co-op party games in Unreal Engine 5.8 and 5.9: Steam hosting and joining,
 voice chat, a lobby, menus, settings, saves, carrying and throwing, and an animated
 character.
 

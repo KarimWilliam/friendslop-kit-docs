@@ -49,6 +49,9 @@ bEnabled=true
 
 [/Script/Engine.AudioSettings]
 VoiPSampleRate=Normal24000Hz
+
+[/Script/Engine.RendererSettings]
+r.Lumen.DiffuseIndirect.AsyncCompute=0
 ```
 
 What these do:
@@ -62,6 +65,8 @@ What these do:
   friends before you have an app of your own. Replace it with your own app ID to ship.
 - **Voice.** Switches voice chat on and sends it at 24 kHz. Every player must run the
   same sample rate.
+- **Renderer.** Prevents a graphics crash seen on some cards with Unreal's default
+  lighting settings.
 
 ### `Config/DefaultGame.ini`
 
@@ -103,16 +108,6 @@ prompt. One hosts and the other joins it:
 
 To test over Steam, both players need Steam running, and each needs their own Steam
 account.
-
-### If the game or editor closes with "GPU crashed" or "D3D device removed"
-
-Some graphics cards hit an Unreal 5.8 fault when virtual shadow maps and Lumen are both
-on, which is how Epic's own templates are set up. If you see it, add this line to the
-`[/Script/Engine.RendererSettings]` section of `Config/DefaultEngine.ini`:
-
-```ini
-r.Lumen.DiffuseIndirect.AsyncCompute=0
-```
 
 ## 4. Packaged builds and Steam
 
