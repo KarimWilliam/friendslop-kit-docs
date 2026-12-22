@@ -1,0 +1,13 @@
+title: Friendslop Kit
+description: Documentation for Friendslop Kit, a co-op party game starting point for Unreal Engine 5.8.
+remote_theme: just-the-docs/just-the-docs@v0.10.1
+plugins:
+  - jekyll-remote-theme
+  - jekyll-relative-links
+  - jekyll-seo-tag
+search_enabled: true
+heading_anchors: true
+footer_content: "Copyright (c) 2026 Karim William."
+exclude:
+  - README.md
+  - sync.py
