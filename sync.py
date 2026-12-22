@@ -8,7 +8,7 @@ import sys
 
 # Page order in the website's menu. README is the front page.
 PAGES = ["README", "Setup", "Sessions", "Voice", "Settings", "Character", "Menus", "Saves",
-         "Carrying", "Achievements", "Sounds", "KnownLimits", "ThirdParty"]
+         "Carrying", "Achievements", "Sounds", "ThirdParty"]
 TITLES = {"README": "Home", "Setup": "Setup"}
 
 source = pathlib.Path(sys.argv[1])

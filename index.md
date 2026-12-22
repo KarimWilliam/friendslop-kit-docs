@@ -22,7 +22,6 @@ character.
 | [Interacting, carrying and the hotbar](Carrying.md) | Doors, props, items |
 | [Achievements](Achievements.md) | Steam achievements |
 | [Sounds](Sounds.md) | Footsteps, menu sounds, volume sliders |
-| [Known limits](KnownLimits.md) | What the kit does not do |
 | [Third-party notices](ThirdParty.md) | What to include when you ship your game |
 
 ## How the kit is organised

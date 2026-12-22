@@ -1,6 +1,6 @@
 ---
 title: "Third-party notices"
-nav_order: 13
+nav_order: 12
 ---
 
 # Third-party notices
