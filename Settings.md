@@ -30,8 +30,8 @@ Changes take effect at once and are saved when the screen closes.
 Players can change every action except look, pause, the hotbar number keys, the mouse
 wheel and the gamepad sticks. Giving an action a key that is already taken swaps the two.
 
-F3 (a developer overlay with lobby and voice details) and F4 (third-person view) are
-fixed keys, and also work in a shipped game.
+F4 switches to a third-person view. F3 shows a developer overlay with lobby and voice
+details, except in a Shipping build. These two keys cannot be changed.
 
 ## Reading and changing settings in Blueprint
 
