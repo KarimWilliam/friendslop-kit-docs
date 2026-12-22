@@ -1,8 +1,3 @@
----
-title: "Player settings"
-nav_order: 5
----
-
 # Player settings
 
 The settings screen has four tabs and opens from the main menu and the pause menu.

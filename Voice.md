@@ -1,8 +1,3 @@
----
-title: "Voice chat"
-nav_order: 4
----
-
 # Voice chat
 
 Voice chat works as soon as the config from [Setup](Setup.md) is in place. It has noise

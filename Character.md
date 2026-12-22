@@ -1,8 +1,3 @@
----
-title: "Character"
-nav_order: 6
----
-
 # Character
 
 Every player gets `BP_FriendslopCharacter`: first person for its own player, a full

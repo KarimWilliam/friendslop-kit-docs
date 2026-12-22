@@ -1,8 +1,3 @@
----
-title: "Menus, HUD and style"
-nav_order: 7
----
-
 # Menus, HUD and style
 
 Every screen is a Widget Blueprint in the plugin's `UI` folder that you can open and

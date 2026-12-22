@@ -1,8 +1,3 @@
----
-title: "Third-party notices"
-nav_order: 12
----
-
 # Third-party notices
 
 The kit includes work by others. This page says what you must do when you ship a game

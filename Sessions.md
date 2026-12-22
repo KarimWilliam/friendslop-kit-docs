@@ -1,8 +1,3 @@
----
-title: "Hosting, joining and the lobby"
-nav_order: 3
----
-
 # Hosting, joining and the lobby
 
 Players host and join through Steam lobbies. Without Steam running, or with the

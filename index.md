@@ -1,8 +1,3 @@
----
-title: "Home"
-nav_order: 1
----
-
 # Friendslop Kit
 
 A starting point for co-op party games in Unreal Engine 5.8: Steam hosting and joining,

@@ -1,8 +1,3 @@
----
-title: "Achievements"
-nav_order: 10
----
-
 # Achievements
 
 Achievements go through Steam. Create them on the Steamworks site, then list their API

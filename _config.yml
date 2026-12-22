@@ -11,3 +11,30 @@ footer_content: "Copyright (c) 2026 Karim William."
 exclude:
   - README.md
   - sync.py
+
+# Each page's name and place in the menu.
+defaults:
+  - scope: { path: "index.md" }
+    values: { title: "Home", nav_order: 1 }
+  - scope: { path: "Setup.md" }
+    values: { title: "Setup", nav_order: 2 }
+  - scope: { path: "Sessions.md" }
+    values: { title: "Hosting, joining and the lobby", nav_order: 3 }
+  - scope: { path: "Voice.md" }
+    values: { title: "Voice chat", nav_order: 4 }
+  - scope: { path: "Settings.md" }
+    values: { title: "Player settings", nav_order: 5 }
+  - scope: { path: "Character.md" }
+    values: { title: "Character", nav_order: 6 }
+  - scope: { path: "Menus.md" }
+    values: { title: "Menus, HUD and style", nav_order: 7 }
+  - scope: { path: "Saves.md" }
+    values: { title: "Saves", nav_order: 8 }
+  - scope: { path: "Carrying.md" }
+    values: { title: "Interacting, carrying and the hotbar", nav_order: 9 }
+  - scope: { path: "Achievements.md" }
+    values: { title: "Achievements", nav_order: 10 }
+  - scope: { path: "Sounds.md" }
+    values: { title: "Sounds", nav_order: 11 }
+  - scope: { path: "ThirdParty.md" }
+    values: { title: "Third-party notices", nav_order: 12 }

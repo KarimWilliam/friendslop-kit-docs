@@ -1,8 +1,3 @@
----
-title: "Interacting, carrying and the hotbar"
-nav_order: 9
----
-
 # Interacting, carrying and the hotbar
 
 ## Something a player can use

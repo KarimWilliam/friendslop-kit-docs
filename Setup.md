@@ -1,8 +1,3 @@
----
-title: "Setup"
-nav_order: 2
----
-
 # Friendslop Kit: setting up a project
 
 The kit is a plugin. It has no example project to download: you add a few lines to your

@@ -1,8 +1,3 @@
----
-title: "Saves"
-nav_order: 8
----
-
 # Saves
 
 The kit keeps two kinds of save, in separate files:

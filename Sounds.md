@@ -1,8 +1,3 @@
----
-title: "Sounds"
-nav_order: 11
----
-
 # Sounds
 
 The kit plays sounds from slots in **Project Settings > Game > Friendslop Kit**. An empty
