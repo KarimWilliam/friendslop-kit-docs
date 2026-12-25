@@ -51,7 +51,11 @@ bEnabled=true
 VoiPSampleRate=Normal24000Hz
 
 [/Script/Engine.RendererSettings]
-r.Lumen.DiffuseIndirect.AsyncCompute=0
+r.DynamicGlobalIlluminationMethod=0
+r.ReflectionMethod=0
+r.Shadow.Virtual.Enable=0
+r.AntiAliasingMethod=1
+r.DefaultFeature.MotionBlur=False
 ```
 
 What these do:
@@ -65,8 +69,10 @@ What these do:
   friends before you have an app of your own. Replace it with your own app ID to ship.
 - **Voice.** Switches voice chat on and sends it at 24 kHz. Every player must run the
   same sample rate.
-- **Renderer.** Prevents a graphics crash seen on some cards with Unreal's default
-  lighting settings.
+- **Renderer.** Makes the game run well on low-end graphics cards. It switches off
+  Lumen, virtual shadow maps and motion blur, and uses FXAA, which leaves no trails
+  behind moving characters. A new Unreal project has the heavy options on. If your
+  project already has these settings, replace them.
 
 ### `Config/DefaultGame.ini`
 
